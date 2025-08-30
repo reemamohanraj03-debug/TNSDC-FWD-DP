@@ -1,0 +1,73 @@
+body {
+
+  background: black;
+
+  color: white;
+
+  font-family: Arial, sans-serif;
+
+  text-align: center;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+h1 {
+
+  margin-top: 40px;
+
+  font-size: 28px;
+
+  font-weight: normal;
+
+}
+
+.circle {
+
+  width: 250px;
+
+  height: 250px;
+
+  border-radius: 50%;
+
+  border: 2px solid orange;
+
+  margin: 50px auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: white;
+
+  font-size: 48px;
+
+  position: relative;
+
+  box-shadow: 0 0 15px orange;
+
+}
+
+.circle span {
+
+  font-size: 16px;
+
+  margin-top: 10px;
+
+  color: #aaa;
+
+}
+
+.circle sup {
+
+  font-size: 16px;
+
+  vertical-align: super;
+
+}
